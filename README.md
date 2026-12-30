@@ -1,30 +1,25 @@
-# 💫 About Me:
- I'm an italian Junior Developer. I love building tools, exploring networks, and making cool stuff happen with code.
+# hey, i'm gecky 👋
 
+**developer · entrepreneur · tech enthusiast**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/geckyyyy) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gecky@gmasiero.it) [![Website](https://img.shields.io/badge/Website-000000?logo=About.me&logoColor=white)](https://www.gmasiero.it)
-## 💻 Tech Stack:
-<details>
-  <summary>Proficient (commonly used)</summary><br/>
+I build software, AI-powered systems and tools that solve real problems. Based in Italy 🇮🇹
 
-  [![My Skills](https://skillicons.dev/icons?i=py,java,git,cloudflare,sqlite,mysql,docker,github,bash,linux,windows,md,maven,ubuntu,vscode,notion,postgres)](https://skillicons.dev)
-</details>
+Currently building **[NorthLeap](https://northleap.it)** — an AI platform helping businesses improve and automate their workflows.
 
-<details>
-  <summary>Confident (less commonly used)</summary><br/>
+## what i'm up to
 
-  [![My Skills](https://skillicons.dev/icons?i=figma,mongodb,js,html,css,ps,vite,react,tailwind,githubactions,debian,powershell,nodejs,npm,raspberrypi,nginx)](https://skillicons.dev)
-</details>
+- Building AI agents and automation tools
+- Exploring infrastructure, self-hosting and backend systems
+- Turning ideas into useful products
 
-<details>
-  <summary>Tried (but don't use frequently)</summary><br/>
+## github activity
 
-  [![My Skills](https://skillicons.dev/icons?i=pr,wordpress,arduino,gcp,php,godot,pycharm,replit,bootstrap,kali,arch,laravel,visualstudio)](https://skillicons.dev)
-</details>
+[![Gecky's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Gecky2102&theme=github-compact&hide_border=true&area=true)](https://github.com/Gecky2102)
 
-<details>
-  <summary>Soon™️</summary><br/>
+## find me
 
-  [![My Skills](https://skillicons.dev/icons?i=c,cs,cpp)](https://skillicons.dev)
-</details>
+[Website](https://www.gmasiero.it) · [Instagram](https://instagram.com/geckyyyy) · [Email](mailto:gecky@gmasiero.it)
+
+---
+
+<sub>Always building something.</sub>
