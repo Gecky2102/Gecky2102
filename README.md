@@ -14,11 +14,11 @@ Currently building **[NorthLeap](https://northleap.it)** — an AI platform help
 
 ## github activity
 
-[![Gecky's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Gecky2102&theme=github-compact&hide_border=true&area=true)](https://github.com/Gecky2102)
+![3D contribution graph](./profile-3d-contrib/profile-night-rainbow.svg)
 
 ## find me
 
-[Website](https://www.gmasiero.it) · [Instagram](https://instagram.com/geckyyyy) · [Email](mailto:gecky@gmasiero.it)
+[Website](https://www.gmasiero.it) · [Instagram](https://instagram.com/geckyyyy) · [Email](mailto:g.masiero@northleap.it)
 
 ---
 
